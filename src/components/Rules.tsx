@@ -89,14 +89,8 @@ const Rules = () => {
           sanctions: [
             'Exclusion from participating in SFC rallies',
             'Individual attacks still allowed',
-            'Applied for single GRAVE offense or 3 MINOR offenses'
+            'Applied for a single GRAVE offense'
           ]
-        },
-        {
-          level: 'MINOR',
-          color: '#fbbf24',
-          violations: ['Individual F/SH attack to obtain initial prize'],
-          sanctions: ['Player exclusion from Fort Battles for 1 phase of the season']
         }
       ]
     }
