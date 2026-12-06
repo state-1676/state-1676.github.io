@@ -5,7 +5,7 @@
     "fullName": "Better after Dark",
     "rank": 1,
     "members": 100,
-    "svsScore": "NAP4 Mastery",
+    "svsScore": "NAP3 Mastery",
     "description": "Born from the fusion of AOT and 3NG, BaD represents elite strategic excellence and coordinated warfare.",
     "achievements": [
       "Diplomatic Mastery",
@@ -18,31 +18,13 @@
     "tagline": "Fusion. Power. Strategy."
   },
   {
-    "id": "arc",
-    "name": "ARC",
-    "fullName": "ARChitects of Chaos",
-    "rank": 2,
-    "members": 100,
-    "svsScore": "NAP4 Elite",
-    "description": "Tactical innovators specializing in coordinated strikes and strategic positioning within NAP4.",
-    "achievements": [
-      "Thug Life",
-      "Top Alliance Power",
-      "Event Coordination"
-    ],
-    "leader": "Storm Leader",
-    "color": "#bf00ff",
-    "bgGradient": "from-[#bf00ff]/20 to-[#ff004f]/20",
-    "tagline": "Innovation. Precision. Storm."
-  },
-  {
     "id": "apx",
     "name": "APX",
     "fullName": "ApexPredators",
-    "rank": 3,
+    "rank": 2,
     "members": 97,
-    "svsScore": "NAP4 Veteran",
-    "description": "Originally from server 1641, APX brings veteran experience and strategic depth to NAP4.",
+    "svsScore": "NAP3 Veteran",
+    "description": "Originally from server 1641, APX brings veteran experience and strategic depth to NAP3.",
     "achievements": [
       "Cross-Server Veterans",
       "Strategic Experience"
@@ -56,9 +38,9 @@
     "id": "mis",
     "name": "MIS",
     "fullName": "BraveHearts",
-    "rank": 4,
+    "rank": 3,
     "members": 94,
-    "svsScore": "NAP4 Newcomer",
+    "svsScore": "NAP3 Newcomer",
     "description": "Arrived from state 1652 in September 2026, MIS is 1676's newest alliance: a free-spirited crew of around 90 playing across the US, Europe, Asia and Oceania.",
     "achievements": [
       "Newest Alliance",

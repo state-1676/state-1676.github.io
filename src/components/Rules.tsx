@@ -13,7 +13,7 @@ const Rules = () => {
       title: 'NAP Requirements',
       icon: Shield,
       color: '#00f0ff',
-      summary: 'Requirements to enter and maintain NAP4 membership.',
+      summary: 'Requirements to enter and maintain NAP3 membership.',
       details: [
         'Must reach at least 5th position in alliance ranking during the last SVS',
         'Respect: All members are expected to act with respect, fostering a friendly and collaborative gaming environment',
@@ -41,11 +41,12 @@ const Rules = () => {
     },
     {
       id: 'city-attack-rules',
-      title: 'City Attack Rules',
+      title: 'City Attack Rules (BIA Event Only)',
       icon: Sword,
       color: '#bf00ff',
-      summary: 'Specific rules governing attacks on cities and territories.',
+      summary: 'These attack rules apply during the BIA event only.',
       details: [
+        'These rules apply during the BIA event only.',
         'Tile attacks are allowed.',
         'No city attacks against players from any alliance.',
         'City attacks are still allowed on players without an alliance.'
@@ -56,13 +57,9 @@ const Rules = () => {
       title: 'F/SH Rules',
       icon: Heart,
       color: '#ff004f',
-      summary: 'Fort and Stronghold event participation guidelines.',
+      summary: 'Forts and Strongholds are on rotation.',
       details: [
-        '5 F: NAP alliances, 5 F: Neutral alliances, 2 F: Non-NAP alliances',
-        'SH: Neutral alliances only',
-        'NAP alliances must open a rally so maximum number of players reach initial prize',
-        'If non-NAP alliance player attacks individually to get initial prize, they can be chased',
-        'Chase punishment: receive an attack in their city'
+        'Forts and Strongholds are shared between the NAP alliances on a rotation.'
       ]
     },
     {
@@ -132,14 +129,14 @@ const Rules = () => {
           className="text-center mb-16"
         >
           <div className="text-[#8efff9] font-mono text-sm mb-4">
-            &gt; NAP4_PROTOCOL_SPECIFICATION...
+            &gt; NAP3_PROTOCOL_SPECIFICATION...
           </div>
           <h2 className="text-4xl sm:text-5xl font-heading font-bold text-gradient text-glow-cyan mb-6">
-            NAP4: Three Pillars of Strategic Cooperation
+            NAP3: Three Pillars of Strategic Cooperation
           </h2>
           <p className="text-xl text-gray-300 max-w-3xl mx-auto leading-relaxed">
             Comprehensive ruleset ensuring <span className="text-[#00f0ff]">harmony, coordination, and mutual benefit</span>
-            for all member alliances in the NAP4 system.
+            for all member alliances in the NAP3 system.
           </p>
           <div className="mt-6 text-[#8efff9] font-mono text-sm">
             &gt; PROTOCOL_STATUS: ACTIVE | ENFORCEMENT: MANDATORY | COMPLIANCE: 100%

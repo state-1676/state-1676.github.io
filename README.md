@@ -43,7 +43,7 @@ Most edits are **data-only**; no code changes needed for typical updates.
 ### `src/data/config.json`
 
 - **`discordLink`** — Main server Discord (Hero, nav, banner-style CTAs).
-- **`allianceDiscordLinks`** — Keys match alliance `id` in `alliances.json` (`th3`, `arc`, `apx`). Used by alliance “Join … Discord” buttons.
+- **`allianceDiscordLinks`** — Keys match alliance `id` in `alliances.json` (`bad`, `apx`, `mis`). Used by alliance “Join … Discord” buttons.
 - **`recruitmentFormUrl`** — Google Form opened from the Join / recruitment section.
 
 ### `src/data/alliances.json`
@@ -52,7 +52,7 @@ Alliance identity: `id`, `name`, `fullName`, `rank`, `members`, colors, gradient
 
 ### `src/data/events.json`
 
-One object per alliance; **`name`** must match **`alliances.json`** `name` (e.g. `TH3`, `ARC`, `APX`). Use `"Vote Based"` and `isVoteDependent` where applicable.
+One object per alliance; **`name`** must match **`alliances.json`** `name` (e.g. `BaD`, `APX`, `MIS`). Use `"Vote Based"` and `isVoteDependent` where applicable.
 
 ### `src/data/videos.json`
 
